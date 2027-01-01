@@ -397,15 +397,16 @@ export const apps: App[] = [
     applicationCategory: 'GameApplication',
     operatingSystem: 'Windows 10 or later',
     requirements: [
-      'Windows 10 (version 1607) or later.',
+      'Windows 10 (version 1903) or later.',
       'A microphone and speakers or headset.',
       'Uses the speech voices installed in Windows.',
-      'Works offline: no account or internet connection needed.',
+      'An account is required: sign in with your email address (you get a one-time code).',
+      'Internet is needed to sign in the first time and for Community. Stay signed in to open the app offline.',
     ],
     hero: { src: cpRun, alt: 'CoPilot Checklist running a Cessna Citation preflight checklist, with completed items ticked', frame: 'raw' },
     overview: [
       'CoPilot Checklist is part of the ATLsim CoPilot series of flight simulator add-ons. It acts as your first officer for checklists: it reads each challenge aloud, listens for your response, and moves on.',
-      'Build checklists for any aircraft and run them by voice. Everything stays on your PC.',
+      'Build checklists for any aircraft and run them by voice. Your checklists and settings stay on your PC, and you can share aircraft with other simmers through the Community page.',
     ],
     features: [
       {
@@ -420,6 +421,10 @@ export const apps: App[] = [
         shot: { src: cpManager, alt: 'CoPilot Checklist Manager editing a preflight checklist with challenges and valid responses', frame: 'raw' },
       },
       {
+        title: 'Community',
+        body: 'Browse, download, rate and share aircraft checklists with other simmers.',
+      },
+      {
         title: 'Make it sound right',
         body: 'Pick the voice, set the speaking speed, and tune how confident speech recognition must be before it accepts a response. Light, dark and high-contrast themes.',
         shot: { src: cpSettings, alt: 'CoPilot Checklist settings for voice, speech speed and recognition confidence', frame: 'raw' },
@@ -432,7 +437,9 @@ export const apps: App[] = [
     gallery: [],
     faq: [
       { q: 'Which simulators does it work with?', a: 'CoPilot Checklist runs alongside your simulator as a separate Windows app and does not read data from the simulator, so it can be used with any flight simulator on Windows.' },
-      { q: 'Do I need an account?', a: 'No. CoPilot Checklist has no accounts, and your checklists stay on your PC.' },
+      { q: 'Do I need an account?', a: 'Yes. You sign in with your email address to use the app, and Microsoft emails you a one-time code. Your checklists and settings stay on your PC.' },
+      { q: 'Can I use it offline?', a: 'Yes, after your first sign-in, if you keep “Keep me signed in on this PC” selected. Community needs an internet connection.' },
+      { q: 'How do I delete my data and account?', a: 'On the Community page, “Delete all my community data” removes what you shared and rated. To close the sign-in account, email support@chrisgonzalez.net.' },
       { q: 'Where can I download it?', a: 'CoPilot Checklist is available on the Microsoft Store for Windows.' },
     ],
     support: [
@@ -440,10 +447,10 @@ export const apps: App[] = [
       { q: 'CoPilot stopped talking', a: 'Say “Start speaking” (or “Unmute”). If it stopped listening too, say “Start listening”.' },
     ],
     privacyHighlights: [
-      'No personal information is collected, and nothing is sent to me or anyone else.',
-      'Checklists, settings and error logs are stored on your PC.',
+      'You sign in with an account. The service stores your email address, display name and anything you share or rate.',
+      'Checklists, settings and error logs are stored on your PC unless you share an aircraft.',
       'Your voice is recognized on your PC by Windows and is never recorded or sent anywhere.',
-      'No accounts, advertising, analytics or tracking.',
+      'No advertising, analytics or tracking.',
     ],
     disclaimer: 'For flight simulation use only. Not for real-world aviation.',
   },
